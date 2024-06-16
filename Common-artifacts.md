@@ -4,9 +4,9 @@
 
 +10% of the total attack damage
 
-**Obtained**
+**Dropped**
 
-Obtained by mining stone
+Dropped from stone (not cobblestone)
 
 **Chance**
 
@@ -28,9 +28,9 @@ Crafted with 4 Lucky Pebbles in a square shape
 
 50% chance to not consume food after eating
 
-**Location**
+**Found**
 
-Savanna village house chest
+Found in savanna village house chests
 
 **Chance**
 
@@ -42,7 +42,7 @@ Savanna village house chest
 
 If you attack a living entity while carrying this artifact, it will get the glowing effect for 20 seconds
 
-**Obtained**
+**Bought**
 
 Bought from a Cleric villager
 
@@ -56,7 +56,7 @@ Bought from a Cleric villager
 
 If you attack a living entity while carrying this artifact, it will get poison I for 3 seconds
 
-**Obtained**
+**Dropped**
 
 Dropped by Zombie if hit with empty hand
 
@@ -70,7 +70,7 @@ Dropped by Zombie if hit with empty hand
 
 If you attack a living entity while carrying this artifact, it will get weakness I for 8 seconds
 
-**Obtained**
+**Bought**
 
 Bought from a Wandering Trader
 
