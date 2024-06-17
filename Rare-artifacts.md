@@ -115,7 +115,7 @@ Found in plains village house chests
 **Effects**
 
 * After kill heals 1HP + 1HP per 8 Hearts the killed entity had
-* 20% 
+* +20% Speed in the night
 **Dropped**
 
 Dropped from bats
@@ -123,3 +123,65 @@ Dropped from bats
 **Chance**
 
 50% per bat
+
+## Vampire Fang
+
+**Effects**
+
+* After kill heals 1HP + 1HP per 8 Hearts the killed entity had
+* +20% Speed in the night
+
+**Dropped**
+
+Dropped from bats
+
+**Chance**
+
+50% per bat
+
+## Vampire Fang
+
+**Effects**
+
+* After kill heals 1HP + 1HP per 8 Hearts the killed entity had
+* +20% Speed in the night
+
+**Dropped**
+
+Dropped from bats
+
+**Chance**
+
+50% per bat
+
+## Yang
+
+**Effects**
+
+* +3 Attack Damage
+* +20% Speed during day
+* -20% Speed during night if Yin not equipped
+
+**Found**
+
+Found in mineshaft chests
+
+**Chance**
+
+8% per chest
+
+## Yin
+
+**Effects**
+
+* +3 Attack Damage
+* +20% Speed during night
+* -20% Speed during day if Yang not equipped
+
+**Found**
+
+Found in mineshaft chests
+
+**Chance**
+
+8% per chest
