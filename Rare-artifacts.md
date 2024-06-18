@@ -75,7 +75,7 @@ Found stronghold library chests
 
 **Chance**
 
-15% per chest
+20% per chest
 
 ## Rain Maracas
 ACTIVE ARTIFACT
