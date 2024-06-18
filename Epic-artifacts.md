@@ -96,23 +96,6 @@ Found in jungle temples
 
 5% per chest
 
-## Lizard's tail
-
-**Effects**
-
-* 30% chance to not die on lethal damage and get the Autotomy effect for 15 seconds
-* This artifact is dropped if effect applied
-* You can't pick up the artifact for 15 seconds
-* Autotomy speeds you up and you can't die during this effect
-
-**Found**
-
-Found in jungle temples
-
-**Chance**
-
-5% per chest
-
 ## Mars' Spear
 
 **Effects**
