@@ -124,36 +124,6 @@ Dropped from bats
 
 50% per bat
 
-## Vampire Fang
-
-**Effects**
-
-* After kill heals 1HP + 1HP per 8 Hearts the killed entity had
-* +20% Speed in the night
-
-**Dropped**
-
-Dropped from bats
-
-**Chance**
-
-50% per bat
-
-## Vampire Fang
-
-**Effects**
-
-* After kill heals 1HP + 1HP per 8 Hearts the killed entity had
-* +20% Speed in the night
-
-**Dropped**
-
-Dropped from bats
-
-**Chance**
-
-50% per bat
-
 ## Yang
 
 **Effects**
